@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-31)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`2311c44`](https://github.com/stdlib-js/stdlib/commit/2311c44f5f74e3064e407aeaa33b52af21a9b8fb) - **refactor:** use `constants/float64/nan` in `stats/base/dists/exponential/stdev` [(#18098)](https://github.com/stdlib-js/stdlib/pull/18098) _(by Devansh Patel)_
 -   [`e4ae867`](https://github.com/stdlib-js/stdlib/commit/e4ae8677c364fe0201cbbe5444c307e63806d463) - **test:** migrate `stats/base/dists/exponential/stdev` to ULP-based assertions [(#14936)](https://github.com/stdlib-js/stdlib/pull/14936) _(by Athan Reines)_
 -   [`f9dbbfa`](https://github.com/stdlib-js/stdlib/commit/f9dbbfaf48e1830f1c9fb685856eac2edba3fac6) - **docs:** fix C examples [(#11138)](https://github.com/stdlib-js/stdlib/pull/11138) _(by anee3, Athan Reines)_
 -   [`5cc3f4f`](https://github.com/stdlib-js/stdlib/commit/5cc3f4f8aad580d87fe6ae2ed41271e4791cca70) - **bench:** refactor to use string interpolation in `stats/base/dists/exponential` [(#10346)](https://github.com/stdlib-js/stdlib/pull/10346) _(by Vishal Gaikwad)_
@@ -28,9 +29,10 @@
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 6 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Devansh Patel
 -   Philipp Burckhardt
 -   Siddhartha Mondal
 -   Vishal Gaikwad
